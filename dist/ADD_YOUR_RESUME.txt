@@ -1,0 +1,6 @@
+The live resume is:
+
+  public/resume.pdf
+
+Download Resume saves it as Pranav_Reddy_Resume.pdf.
+Replace public/resume.pdf when you want to publish a newer file, then refresh.
